@@ -60,4 +60,5 @@ I specialise in low-level systems, web technologies, and game design. While I ca
 
 ---
 
-> Rei Taylor; Creator of Dandelions RPG and Skyerofall RPG
+<!-- I don't need this -->
+<!-- > Rei Taylor; Creator of Dandelions RPG and Skyerofall RPG -->
